@@ -19,10 +19,9 @@ AI Solutions Developer (contract) at WEBINFORM IT Ltd and Econometrics and Data 
 
 | Project | What it is | Links |
 |---------|------------|-------|
-| **Active Companion** | Meeting-assistant lab in Python: a sliding context window, heuristic intent classification and TF-IDF retrieval turn a transcript into evidence cards with named sources. Scripted-replay lab with public MIT-licensed source. | [Source](https://github.com/pappdavid/active-companion) · [Replay](https://active-companion-replay.vercel.app/) |
-| **Faultline** | Executable browser model of retries and idempotency: lose the request before commit or the response after it, see the duplicate effect of a naive retry, then replay against an idempotent receiver. | [Live](https://davidpapp.dev/faultline/index.html) · [Source](https://github.com/pappdavid/faultline) |
 | **Order Extract Review** | Runs synthetic order extraction and validation in the browser, with failed rules and source evidence in a review queue. | [Demo](https://pappdavid.github.io/order-extract-review/) · [Source](https://github.com/pappdavid/order-extract-review) |
 | **LLM Stream Normalizer** | Replays synthetic OpenAI, Anthropic, and Gemini stream fixtures in a common event format. No live API calls. | [Demo](https://pappdavid.github.io/llm-stream-normalizer/) · [Source](https://github.com/pappdavid/llm-stream-normalizer) |
+| **Faultline** | Executable browser model of retries and idempotency: lose the request before commit or the response after it, see the duplicate effect of a naive retry, then replay against an idempotent receiver. | [Live](https://davidpapp.dev/faultline/index.html) · [Source](https://github.com/pappdavid/faultline) |
 
 ### About
 
