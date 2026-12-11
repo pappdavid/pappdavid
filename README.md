@@ -36,10 +36,10 @@ AI Solutions Developer (contract) at WEBINFORM IT Ltd and Econometrics and Data 
 
 In active development:
 
-- [**VoidArch Context**](https://github.com/VoidArch-Labs/voidarch-context): local-first repository memory, search, code graph and token-budgeted context packs for AI coding agents. v0.1, verification currently failing.
-- [**VoidArch Studio**](https://github.com/VoidArch-Labs/voidarch-studio): local control room for coding-agent sessions, worktrees and safety hooks, with a Tauri desktop shell. Active development, publicly viewable proprietary source, verification currently failing.
+- [**VoidArch Context**](https://github.com/VoidArch-Labs/voidarch-context): local-first repository memory, search, code graph and token-budgeted context packs for AI coding agents.
+- [**VoidArch Studio**](https://github.com/VoidArch-Labs/voidarch-studio): local control room for coding-agent sessions, worktrees and safety hooks, with a Tauri desktop shell.
 
-Other interactive pieces on the portfolio site: [Self-Interview](https://davidpapp.dev/demos/self-interview/), [Task-to-Flow](https://davidpapp.dev/demos/task-to-flow/) and [Fit-Finder](https://davidpapp.dev/demos/rolefit-quiz/). Personal projects are prototypes; deployment does not imply a production customer integration.
+Other interactive pieces on the portfolio site: [Self-Interview](https://davidpapp.dev/demos/self-interview/), [Task-to-Flow](https://davidpapp.dev/demos/task-to-flow/) and [Fit-Finder](https://davidpapp.dev/demos/rolefit-quiz/).
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:06B6D4&height=2" alt="" width="100%" />
 
