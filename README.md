@@ -15,17 +15,19 @@ AI Solutions Developer (contract) at WEBINFORM IT Ltd and Econometrics and Data 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:06B6D4&height=2" alt="" width="100%" />
 
-### Working demos
+### Projects
 
 | Project | What it is | Links |
 |---------|------------|-------|
-| **Order Extract Review** | Runs synthetic order extraction and validation in the browser, with failed rules and source evidence in a review queue. | [Demo](https://pappdavid.github.io/order-extract-review/) · [Source](https://github.com/pappdavid/order-extract-review) |
-| **LLM Stream Normalizer** | Replays synthetic OpenAI, Anthropic, and Gemini stream fixtures in a common event format. No live API calls. | [Demo](https://pappdavid.github.io/llm-stream-normalizer/) · [Source](https://github.com/pappdavid/llm-stream-normalizer) |
+| **Portfolio platform** | The application behind davidpapp.dev: a Next.js site with a retrieval-grounded assistant, a project catalog and CV generation. In development since 2023. | [Live](https://davidpapp.dev) · [Source](https://github.com/pappdavid/portfolio-platform) |
+| **Active Companion** | Meeting-assistant lab: a sliding context window detects intent and retrieves evidence cards that name their source, with a scripted replay. | [Replay](https://active-companion-replay.vercel.app) · [Source](https://github.com/pappdavid/active-companion) |
 | **Faultline** | Executable browser model of retries and idempotency: lose the request before commit or the response after it, see the duplicate effect of a naive retry, then replay against an idempotent receiver. | [Live](https://davidpapp.dev/faultline/index.html) · [Source](https://github.com/pappdavid/faultline) |
+| **Order Extract Review** | Runs order extraction and validation in the browser, with failed rules and source evidence in a review queue. | [Demo](https://pappdavid.github.io/order-extract-review/) · [Source](https://github.com/pappdavid/order-extract-review) |
+| **LLM Stream Normalizer** | Turns OpenAI, Anthropic and Gemini streams into one event format; the demo runs the library in the browser. | [Demo](https://pappdavid.github.io/llm-stream-normalizer/) · [Source](https://github.com/pappdavid/llm-stream-normalizer) |
 
 ### About
 
-- 🎓 Studying Econometrics and Data Science at **Vrije Universiteit Amsterdam**; university studies began in 2024, the programme changed in September 2026, and graduation is expected in 2028
+- 🎓 Studying Econometrics and Data Science at **Vrije Universiteit Amsterdam** (BSc, expected 2028)
 - 🔧 AI Solutions Developer working on AI integrations, backend logic, automation, and user-facing AI features
 - 🧭 Interested in roles that combine technical implementation, product thinking, and project delivery
 - 📍 Based in the Rotterdam area, Netherlands — available for full-time work
