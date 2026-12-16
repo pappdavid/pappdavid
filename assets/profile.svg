@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 164" width="960" height="164" role="img" aria-labelledby="title">
+<title id="title">David Papp · AI Solutions Developer</title>
+<defs>
+  <linearGradient id="ink"><stop stop-color="#101223"/><stop offset="1" stop-color="#191534"/></linearGradient>
+  <linearGradient id="signal"><stop stop-color="#9475ff"/><stop offset="1" stop-color="#59ecf4"/></linearGradient>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#918de0" opacity=".24"/></pattern>
+</defs>
+<rect width="960" height="164" rx="14" fill="url(#ink)"/>
+<rect x="453" width="507" height="164" fill="url(#grid)"/>
+<path d="M38 47h6v71h-6z" fill="#60e9f6"/>
+<text x="67" y="83" font-family="Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-2" fill="#fafaff">David Papp</text>
+<text x="70" y="119" fill="#b3c5ff" font-family="monospace" font-size="21" letter-spacing="2">AI SOLUTIONS DEVELOPER</text>
+<g fill="none" stroke="url(#signal)" stroke-width="3" stroke-linecap="round">
+  <path d="M506 38H595Q613 38 627 52L643 68Q657 82 675 82H924"/>
+  <path d="M506 126H595Q613 126 627 112L643 96Q657 82 675 82H741Q759 82 773 68L789 52Q803 38 821 38H924"/>
+  <path d="M506 82H741Q759 82 773 96L789 112Q803 126 821 126H924" opacity=".55"/>
+</g>
+<g fill="#15162d" stroke-width="3">
+  <g stroke="#a084ff"><circle cx="544" cy="38" r="6"/><circle cx="576" cy="82" r="6"/><circle cx="526" cy="126" r="6"/></g>
+  <rect x="698" y="72" width="20" height="20" rx="4" transform="rotate(45 708 82)" stroke="#85caff"/>
+  <g stroke="#60eaf6"><circle cx="852" cy="38" r="6"/><circle cx="890" cy="82" r="6"/><circle cx="836" cy="126" r="6"/></g>
+</g>
+</svg>
